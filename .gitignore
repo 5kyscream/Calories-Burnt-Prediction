@@ -1,0 +1,14 @@
+# Virtual environment
+venv/
+
+# Python caching
+__pycache__/
+*.py[cod]
+*$py.class
+
+# IDE configurations
+.vscode/
+.idea/
+
+# Local model saves that are generated (optional, but since we need to commit model.pkl for deployment, we don't ignore it)
+# we want model.pkl to be tracked so that Streamlit community cloud can load it directly.
