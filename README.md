@@ -30,7 +30,7 @@ The model uses an **XGBoost Regressor** trained on a 80-20 split, achieving exce
 
 ### Step 1: Clone or Download the repository
 ```bash
-git clone https://github.com/YOUR_USERNAME/calorie-burnt-prediction.git
+git clone https://github.com/5kyscream/calorie-burnt-prediction.git
 cd calorie-burnt-prediction
 ```
 
